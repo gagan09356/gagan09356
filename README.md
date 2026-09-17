@@ -100,7 +100,7 @@ Pick a card. Every one is a real repo.
       AI that reads a CV and drafts a friendly cover letter. Python + Groq.
     </td>
     <td width="50%">
-      <h3>🧠 <a href="https://github.com/gagan09356/Scaler_AI">Scaler AI lab</a></h3>
+      <h3>🧠 <a href="https://github.com/gagan09356/Scaler_AI">AI lab</a></h3>
       Playground for agents, a shopping assistant, and a website summarizer.
     </td>
   </tr>
